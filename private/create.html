@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Make a Fit! | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/dashboard.html">wear<span>well.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="/dashboard.html">Home</a>
+                <a href="/wardrobe.html">Wardrobe</a>
+                <a href="/create.html">Make a Fit!</a>
+                <a href="/shuffle.html">Shuffle</a>
+                <a href="/favorites.html">My Outfits</a>
+                <a href="/explore.html">Explore</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logout" class="link">Log out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="page-title">
+                <p class="eyebrow">THE STYLING STUDIO</p>
+                <h1>Make a Fit!</h1>
+                <p>Click a clothing item to add it, then drag it around your canvas.</p>
+            </section>
+            <section class="studio">
+                <aside class="panel">
+                    <h2>Your clothes</h2>
+                    <div id="palette" class="palette"></div>
+                </aside>
+                <section>
+                    <div id="canvas" class="canvas" aria-label="Outfit collage workspace"></div>
+                    <p class="small">Select an image to resize, rotate or change its layer. Drag with a mouse or touch.</p>
+                </section>
+                <aside class="panel">
+                    <h2>Editing tools</h2>
+                    <label>
+                        Size
+                        <input id="size" type="range" min="10" max="90" value="30">
+                    </label>
+                    <label>
+                        Rotation
+                        <input id="rotation" type="range" min="-180" max="180" value="0">
+                    </label>
+                    <div class="actions">
+                        <button id="forward" class="outline">Forward</button>
+                        <button id="backward" class="outline">Backward</button>
+                        <button id="remove" class="outline danger">Remove</button>
+                        <button id="clear" class="outline danger">Clear canvas</button>
+                    </div>
+                    <form id="outfit-form">
+                        <fieldset>
+                            <legend>Save your look</legend>
+                            <label>
+                                Outfit name
+                                <input name="name" required maxlength="100">
+                            </label>
+                            <label>
+                                Description
+                                <textarea name="description" maxlength="1000"></textarea>
+                            </label>
+                            <label>
+                                Privacy
+                                <select name="privacy">
+                                    <option value="private">Private</option>
+                                    <option value="public">Public</option>
+                                </select>
+                            </label>
+                            <button class="red">Save outfit</button>
+                        </fieldset>
+                    </form>
+                </aside>
+            </section>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/create.js"></script>
+    </body>
+</html>
