@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>My Wardrobe | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/dashboard.html">wear<span>well.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="/dashboard.html">Home</a>
+                <a href="/wardrobe.html">Wardrobe</a>
+                <a href="/create.html">Make a Fit!</a>
+                <a href="/shuffle.html">Shuffle</a>
+                <a href="/favorites.html">My Outfits</a>
+                <a href="/explore.html">Explore</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logout" class="link">Log out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="page-title">
+                <p class="eyebrow">THE COLLECTION</p>
+                <h1>My Wardrobe</h1>
+                <p>Everything you own, all in one place.</p>
+            </section>
+            <div class="wardrobe-layout">
+                <aside class="panel" id="upload">
+                    <h2 id="form-title">Add a clothing item</h2>
+                    <form id="item-form">
+                        <label id="image-label">
+                            Clothing image
+                            <input name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+                        </label>
+                        <label>
+                            Clothing name
+                            <input name="name" required maxlength="100">
+                        </label>
+                        <label>
+                            Category
+                            <select name="category" required>
+                                <option>Tops</option>
+                                <option>Bottoms</option>
+                                <option>Dresses</option>
+                                <option>Outerwear</option>
+                                <option>Shoes</option>
+                                <option>Bags</option>
+                                <option>Accessories</option>
+                            </select>
+                        </label>
+                        <label>
+                            Color
+                            <input name="color" required maxlength="50" placeholder="e.g. Green">
+                        </label>
+                        <label>
+                            Description
+                            <textarea name="description" maxlength="1000"></textarea>
+                        </label>
+                        <button class="red">Save item</button>
+                        <button type="button" id="cancel-edit" class="outline" hidden>Cancel edit</button>
+                    </form>
+                </aside>
+                <section>
+                    <div class="filters">
+                        <label>
+                            Search
+                            <input id="search" type="search" placeholder="Find an item">
+                        </label>
+                        <label>
+                            Category
+                            <select id="category">
+                                <option value="">All categories</option>
+                                <option>Tops</option>
+                                <option>Bottoms</option>
+                                <option>Dresses</option>
+                                <option>Outerwear</option>
+                                <option>Shoes</option>
+                                <option>Bags</option>
+                                <option>Accessories</option>
+                            </select>
+                        </label>
+                        <label>
+                            Color
+                            <select id="color">
+                                <option value="">All colors</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div id="items" class="grid cards"></div>
+                </section>
+            </div>
+            <template id="item-template">
+                <article class="item-card">
+                    <figure>
+                        <img alt="">
+                        <figcaption>
+                            <h3></h3>
+                            <p class="meta"></p>
+                            <p class="description"></p>
+                        </figcaption>
+                    </figure>
+                    <div class="actions">
+                        <button class="outline edit">Edit</button>
+                        <button class="outline danger delete">Delete</button>
+                    </div>
+                </article>
+            </template>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/wardrobe.js"></script>
+    </body>
+</html>
