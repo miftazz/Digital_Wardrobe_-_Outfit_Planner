@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Explore | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/dashboard.html">wear<span>well.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="/dashboard.html">Home</a>
+                <a href="/wardrobe.html">Wardrobe</a>
+                <a href="/create.html">Make a Fit!</a>
+                <a href="/shuffle.html">Shuffle</a>
+                <a href="/favorites.html">My Outfits</a>
+                <a href="/explore.html">Explore</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logout" class="link">Log out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="page-title">
+                <p class="eyebrow">THE STYLE COMMUNITY</p>
+                <h1>Explore</h1>
+                <p>Discover looks shared by other members.</p>
+            </section>
+            <section id="outfits" data-explore="true" class="grid cards"></section>
+            <dialog id="details">
+                <button id="close-details" class="outline">Close</button>
+                <h2 id="detail-name"></h2>
+                <div id="detail-preview" class="canvas"></div>
+                <p id="detail-info"></p>
+            </dialog>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/favorites.js"></script>
+    </body>
+</html>
