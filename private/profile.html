@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Profile | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/dashboard.html">wear<span>well.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="/dashboard.html">Home</a>
+                <a href="/wardrobe.html">Wardrobe</a>
+                <a href="/create.html">Make a Fit!</a>
+                <a href="/shuffle.html">Shuffle</a>
+                <a href="/favorites.html">My Outfits</a>
+                <a href="/explore.html">Explore</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logout" class="link">Log out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="page-title">
+                <p class="eyebrow">YOUR ACCOUNT</p>
+                <h1>Profile &amp; Settings</h1>
+            </section>
+            <div class="grid two">
+                <section class="panel">
+                    <h2>Personal information</h2>
+                    <p id="email"></p>
+                    <form id="profile-form">
+                        <label>
+                            Full name
+                            <input name="name" required maxlength="100">
+                        </label>
+                        <button>Save name</button>
+                    </form>
+                </section>
+                <section class="panel">
+                    <h2>Change password</h2>
+                    <form id="password-form">
+                        <label>
+                            Current password
+                            <input name="currentPassword" type="password" required>
+                        </label>
+                        <label>
+                            New password
+                            <input name="password" type="password" required minlength="8">
+                        </label>
+                        <label>
+                            Confirm new password
+                            <input name="confirmPassword" type="password" required minlength="8">
+                        </label>
+                        <button>Change password</button>
+                    </form>
+                </section>
+                <section class="panel">
+                    <h2>Delete account</h2>
+                    <p>This permanently removes your wardrobe and outfits.</p>
+                    <form id="delete-form">
+                        <label>
+                            Confirm password
+                            <input name="password" type="password" required>
+                        </label>
+                        <button class="red">Delete account</button>
+                    </form>
+                </section>
+            </div>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/profile.js"></script>
+    </body>
+</html>
