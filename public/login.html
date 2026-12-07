@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Login | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/">wear<span>well.</span></a>
+            <nav>
+                <a href="/login.html">Login</a>
+                <a class="button" href="/register.html">Register</a>
+            </nav>
+        </header>
+        <main>
+            <section class="auth-panel">
+                <p class="eyebrow">YOUR PERSONAL STYLE SPACE</p>
+                <h1>Welcome back.</h1>
+                <form id="auth-form" data-action="login">
+                    <label>
+                        Email address
+                        <input type="email" name="email" required autocomplete="email">
+                    </label>
+                    <label>
+                        Password
+                        <input type="password" name="password" required minlength="1" autocomplete="current-password">
+                    </label>
+                    <button class="red">Login</button>
+                </form>
+                <p><a href="/register.html">New here? Register</a></p>
+            </section>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/auth.js"></script>
+    </body>
+</html>
