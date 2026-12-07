@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Shuffle My Style! | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/dashboard.html">wear<span>well.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="/dashboard.html">Home</a>
+                <a href="/wardrobe.html">Wardrobe</a>
+                <a href="/create.html">Make a Fit!</a>
+                <a href="/shuffle.html">Shuffle</a>
+                <a href="/favorites.html">My Outfits</a>
+                <a href="/explore.html">Explore</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logout" class="link">Log out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="page-title">
+                <p class="eyebrow">A LITTLE SERENDIPITY</p>
+                <h1>Shuffle My Style!</h1>
+                <p>New looks from the clothes you already own.</p>
+                <button id="shuffle" class="red">Shuffle my style ↻</button>
+            </section>
+            <section class="shuffle-layout">
+                <div id="preview" class="canvas" aria-label="Generated outfit preview"></div>
+                <aside class="panel">
+                    <h2>Your new look</h2>
+                    <p id="shuffle-note">Click Shuffle to begin.</p>
+                    <button id="customize" class="outline" disabled>Open in Make a Fit!</button>
+                    <form id="outfit-form">
+                        <label>
+                            Outfit name
+                            <input name="name" required maxlength="100">
+                        </label>
+                        <label>
+                            Description
+                            <textarea name="description" maxlength="1000"></textarea>
+                        </label>
+                        <label>
+                            Privacy
+                            <select name="privacy">
+                                <option value="private">Private</option>
+                                <option value="public">Public</option>
+                            </select>
+                        </label>
+                        <button id="save" class="red" disabled>Save outfit</button>
+                    </form>
+                </aside>
+            </section>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/shuffle.js"></script>
+    </body>
+</html>
