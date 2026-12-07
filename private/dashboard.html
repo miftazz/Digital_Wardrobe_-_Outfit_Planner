@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Dashboard | Wearwell</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="/dashboard.html">wear<span>well.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="/dashboard.html">Home</a>
+                <a href="/wardrobe.html">Wardrobe</a>
+                <a href="/create.html">Make a Fit!</a>
+                <a href="/shuffle.html">Shuffle</a>
+                <a href="/favorites.html">My Outfits</a>
+                <a href="/explore.html">Explore</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logout" class="link">Log out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="banner">
+                <p class="eyebrow">YOUR STYLE JOURNAL</p>
+                <h1>Welcome, <span id="name"></span>.</h1>
+                <p>What will you wear today?</p>
+                <div class="actions">
+                    <a class="button red" href="/wardrobe.html#upload">Upload new clothes</a>
+                    <a class="button light" href="/create.html">Make a Fit!</a>
+                    <a class="button light" href="/shuffle.html">Shuffle My Style!</a>
+                </div>
+            </section>
+            <section class="grid two">
+                <article class="stat">
+                    <h2 id="item-count">—</h2>
+                    <a href="/wardrobe.html">Clothing items ↗</a>
+                </article>
+                <article class="stat">
+                    <h2 id="outfit-count">—</h2>
+                    <a href="/favorites.html">Saved outfits ↗</a>
+                </article>
+            </section>
+            <section>
+                <h2>Recently added clothes</h2>
+                <div id="recent-items" class="grid cards"></div>
+            </section>
+            <section>
+                <h2>Recently created outfits</h2>
+                <div id="recent-outfits" class="grid cards"></div>
+            </section>
+            <p id="message" role="status" aria-live="polite"></p>
+        </main>
+        <footer>wearwell. &nbsp; / &nbsp; Digital Wardrobe &amp; Outfit Planner</footer>
+        <script src="/js/common.js"></script>
+        <script src="/js/dashboard.js"></script>
+    </body>
+</html>
