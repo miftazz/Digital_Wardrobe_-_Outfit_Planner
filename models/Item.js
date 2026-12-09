@@ -1,4 +1,5 @@
 const mongoose = require('mongoose');
+
 module.exports = mongoose.model('Item', new mongoose.Schema({
     userId: {
         type: mongoose.Schema.Types.ObjectId,
@@ -12,7 +13,7 @@ module.exports = mongoose.model('Item', new mongoose.Schema({
     },
     category: {
         type: String,
-        enum: ['Tops', 'Bottoms', 'Dresses', 'Outerwear', 'Shoes', 'Bags', 'Accessories'],
+        enum: ['Tops', 'Bottoms', 'Dresses', 'Shoes', 'Bags', 'Accessories'],
         required: true
     },
     color: {
