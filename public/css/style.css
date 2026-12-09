@@ -1,4 +1,4 @@
-/* Shared palette, typography and layout */
+
 :root {
   --cream: #fff8e7;
   --green: #175b3e;
@@ -97,6 +97,20 @@ footer {
 }
 .brand span {
   color: var(--red);
+}
+.brand small {
+  display: inline-block;
+  margin-left: 7px;
+  color: var(--green);
+  font-size: .42em;
+  letter-spacing: 0;
+  font-weight: normal;
+}
+.feature-heading {
+  font-size: .9rem;
+  margin: 8px 0 18px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 nav {
   display: flex;
@@ -380,6 +394,13 @@ legend {
 }
 .studio label {
   margin: 10px 0;
+}
+#remove-background {
+  width: 100%;
+  margin: 8px 0;
+}
+.canvas .piece {
+  background: transparent;
 }
 .shuffle-layout {
   display: grid;
