@@ -1,33 +1,48 @@
-const mongoose = require('mongoose');
-const piece = new mongoose.Schema({
+const mongoose = require("mongoose");
+
+const piece = new mongoose.Schema(
+  {
     itemId: {
-        type: mongoose.Schema.Types.ObjectId,
-        required: true
+      type: mongoose.Schema.Types.ObjectId,
+      required: true,
     },
     x: Number,
     y: Number,
     width: Number,
     height: Number,
-    rotation: Number
-}, { _id: false });
-module.exports = mongoose.model('Outfit', new mongoose.Schema({
-    userId: {
+    rotation: Number,
+    removeBackground: {
+      type: Boolean,
+      default: false,
+    },
+  },
+  { _id: false },
+);
+
+module.exports = mongoose.model(
+  "Outfit",
+  new mongoose.Schema(
+    {
+      userId: {
         type: mongoose.Schema.Types.ObjectId,
         required: true,
-        index: true
-    },
-    name: {
+        index: true,
+      },
+      name: {
         type: String,
         required: true,
-        trim: true
-    },
-    description: {
+        trim: true,
+      },
+      description: {
         type: String,
-        default: ''
-    },
-    isPublic: {
+        default: "",
+      },
+      isPublic: {
         type: Boolean,
-        default: false
+        default: false,
+      },
+      canvasData: [piece],
     },
-    canvasData: [piece]
-}, { timestamps: true }));
+    { timestamps: true },
+  ),
+);
